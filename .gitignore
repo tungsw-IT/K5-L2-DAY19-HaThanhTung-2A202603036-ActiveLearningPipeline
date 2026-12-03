@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 .venv/
+.venv-prelabel/
 .ipynb_checkpoints/
 .DS_Store
 .env
